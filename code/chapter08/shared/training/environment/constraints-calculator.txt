@@ -51,7 +51,7 @@ fastapi-cli==0.0.34
 fastapi-cloud-cli==0.28.1
 fastar==0.12.0
 fastrlock==0.8.4
-filelock==4.3.2
+filelock==4.3.0
 flash_attn==2.8.3
 flashinfer-cubin==0.5.3
 flashinfer-python==0.5.3
@@ -153,7 +153,7 @@ packaging==25.0
 pandas==3.0.6
 partial-json-parser==0.2.1.1.post7
 peft==0.18.1
-pillow==12.3.0
+pillow==13.0.0
 pip==26.3
 platformdirs==4.14.9
 prometheus-fastapi-instrumentator==8.1.0
@@ -164,7 +164,7 @@ protobuf==5.29.6
 psutil==7.2.2
 py-cpuinfo==9.0.0
 py-spy==0.4.4
-pyarrow==21.0.0
+pyarrow==26.0.1
 pyasn1==0.6.5
 pyasn1_modules==0.4.2
 pybase64==1.5.2
@@ -188,7 +188,7 @@ python-multipart==0.0.32
 pyvers==0.1.0
 PyYAML==6.0.3
 pyzmq==27.3.0
-ray==2.60.1
+ray==2.57.0
 referencing==0.37.0
 regex==2026.9.29
 requests==2.34.2
@@ -217,12 +217,12 @@ tensorboard-data-server==0.7.2
 tensordict==0.10.0
 tiktoken==0.14.0
 tokenizers==0.22.2
-torch==2.9.0+cu130
+torch==2.13.0
 torchaudio==2.9.0+cu130
 torchdata==0.11.0
 torchvision==0.24.0+cu130
 tqdm==4.70.1
-transformers==4.57.6
+transformers==5.25.0
 triton==3.5.0
 typer==0.29.3
 typing-inspection==0.4.4
